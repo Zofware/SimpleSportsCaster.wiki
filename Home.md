@@ -1,0 +1,3 @@
+# Welcome to the SimpleSportsCaster wiki!
+
+Testing 1, 2, 3...
